@@ -1,6 +1,3 @@
-Here’s the **complete final README.md content** ready to copy-paste into your project:
-
-```markdown
 # 🍷 Napa Valley Conversational Concierge
 
 A smart conversational agent for a Napa Valley wine business that can answer business FAQs, fetch real-time weather, and perform web searches.
@@ -137,6 +134,7 @@ streamlit run app/ui.py --server.port 8501
   * Real-time web search query
   * Live weather query
 
+* Link - https://drive.google.com/file/d/1z22SAm24PLbAqinwmjFeFPiuSwsyPLp7/view?usp=sharing
 ---
 
 ## References
